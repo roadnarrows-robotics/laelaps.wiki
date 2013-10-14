@@ -5,7 +5,7 @@ The Laelaps ROS packages were developed under:
 
 ##Installation:
 ###Step One: Install Ubuntu:
-*Instructions for installing Ubuntu 12.04 can be found here:
+* Instructions for installing Ubuntu 12.04 can be found here:
  * [ubuntu.com/download/desktop](http://www.ubuntu.com/download/desktop)
 
 ###Step Two: Install ROS Groovy

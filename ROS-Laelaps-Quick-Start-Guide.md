@@ -14,8 +14,8 @@ The Laelaps ROS packages were developed under:
 * Install utilities for new _catkin_ build system
  * `sudo apt-get install python-wstool`
 * Run rosdep
- *`sudo rosdep init`
- *rosdep update
+ * `sudo rosdep init`
+ * `rosdep update`
 * Source the ROS configuration files:
  * `sudo source /opt/ros/groovy/setup.bash`
 * If ROS is new to you, you can learn about the basics here:

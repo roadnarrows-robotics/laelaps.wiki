@@ -1,7 +1,7 @@
 ##Prerequisites:
 The Laelaps ROS packages were developed under:
-*_Ubuntu 12.04 64-bit_
-*_ROS Groovy Galapagos_
+* _Ubuntu 12.04 64-bit_
+* _ROS Groovy Galapagos_
 
 ##Installation:
 ###Step One: Install Ubuntu:

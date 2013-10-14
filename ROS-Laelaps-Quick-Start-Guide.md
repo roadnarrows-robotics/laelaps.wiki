@@ -6,11 +6,11 @@ The Laelaps ROS packages were developed under:
 ##Installation:
 ###Step One: Install Ubuntu:
 *Instructions for installing Ubuntu 12.04 can be found here:
- * [ubuntu.com/download/desktop](http://www.ubuntu.com/download/desktop]
+ * [ubuntu.com/download/desktop](http://www.ubuntu.com/download/desktop)
 
 ###Step Two: Install ROS Groovy
 * Instructions for installing ROS Groovy can be found here:
- * [http://www.ros.org/wiki/groovy/Installation/Ubuntu (http://www.ros.org/wiki/groovy/Installation/Ubuntu]
+ * [http://www.ros.org/wiki/groovy/Installation/Ubuntu] (http://www.ros.org/wiki/groovy/Installation/Ubuntu)
 * Install utilities for new _catkin_ build system
  * `sudo apt-get install python-wstool`
 * Run rosdep

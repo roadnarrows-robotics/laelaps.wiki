@@ -18,7 +18,7 @@ The Laelaps ROS packages were developed under:
  * `rosdep update`
 * Source the ROS configuration files:
  * `sudo source /opt/ros/groovy/setup.bash`
-* If ROS is new to you, you can learn about the basics here:
+* If you are new to ROS, you can learn about the basics here:
  * [http://www.ros.org/wiki/ROS/Tutorials](http://www.ros.org/wiki/ROS/Tutorials)
 
 Additional information coming soon!

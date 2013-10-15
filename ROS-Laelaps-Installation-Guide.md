@@ -28,7 +28,6 @@ Source the ROS configuration files:
 sudo source /opt/ros/groovy/setup.bash
 ```
 
-If you are new to ROS, you can learn about the basics here:
- * [http://www.ros.org/wiki/ROS/Tutorials](http://www.ros.org/wiki/ROS/Tutorials)
+New to ROS or maybe just need a refresher? Visit [ROS](http://www.ros.org/wiki/ROS/Tutorials) for some tutorials on how to get started!
 
 Additional information coming soon!

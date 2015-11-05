@@ -2,7 +2,7 @@
 
 ![Laelaps](https://github.com/roadnarrows-robotics/laelaps/wiki/images/LaelapsProdBanner.png)
 
-![LaelapsGif](http://roadnarrows.com/distro/_res/images/laelaps/LaelapsMovie.gif)
+![LaelapsGif](https://github.com/roadnarrows-robotics/laelaps/wiki/images/LaelapsMovie.gif)
 
 
 If you've found yourself on this page:

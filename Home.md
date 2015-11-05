@@ -2,6 +2,9 @@
 
 ![Laelaps](https://github.com/roadnarrows-robotics/laelaps/wiki/images/LaelapsProdBanner.png)
 
+![LaelapsGif](http://roadnarrows.com/distro/_res/images/laelaps/LaelapsMovie.gif)
+
+
 If you've found yourself on this page:
 
 * **A)** You've just purchased a Laelaps wheeled robot, and you want to learn how to use the ROS interface.

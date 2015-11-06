@@ -24,11 +24,6 @@ Be sure to install additional utilities for the new _catkin_ build system...
 sudo apt-get install python-wstool
 ```
 
-... and the ROS [_MoveIt!_](http://moveit.ros.org/wiki/MoveIt!) motion planning framework...
-``` bash 
-sudo apt-get install ros-indigo-moveit-full ros-indigo-robot-model-visualization
-```
-
 ... _and_ the control-msgs package
 ``` bash 
 sudo apt-get install ros-indigo-control-msgs

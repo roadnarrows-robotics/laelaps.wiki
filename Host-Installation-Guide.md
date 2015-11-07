@@ -56,7 +56,7 @@ wget -O - http://roadnarrows.com/packages.roadnarrows.key | sudo apt-key add -
 
 Add the RoadNarrows repository to your list of apt-get sources
 ``` bash
-sudo sh -c "echo 'deb [arch=amd64] http://roadnarrows.com/distro/apt trusty main' > /etc/apt/sources.list.d/rnr.sources.list" 
+sudo sh -c "echo 'deb [arch=amd64] http://roadnarrows.com/distro/apt trusty main-trusty' > /etc/apt/sources.list.d/rnr.sources.list" 
 ```
 
 Update the apt cache

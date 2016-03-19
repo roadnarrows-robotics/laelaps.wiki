@@ -1,7 +1,7 @@
 # Laelaps Distributions
-<img src="https://github.com/roadnarrows-robotics/laelaps/wiki/images/LaelapsProdBanner.png" alt="Laelaps" title="Laelaps"/>
+![Distros][distro_group]
 
-Laelaps distributions are managed by the <em>git</em> branch facilities on
+Laelaps ROS distributions are managed by the <em>git</em> branch facilities on
 github.com.
 
 After a target distribution is feature complete and stable,
@@ -11,19 +11,21 @@ to the branch until end-of-life.
 The <em><b>master</b></em> branch has major development activity and can be
 quite unstable. Using this branch is highly discouraged.
 
-### Contents
-* [**Mythology**](https://github.com/roadnarrows-robotics/laelaps/wiki/Distributions#greek-mythology-theme)
-* [**Asta (latest)**](https://github.com/roadnarrows-robotics/laelaps/wiki/Distributions#-asta)
-* [**Balto (in development)**](https://github.com/roadnarrows-robotics/laelaps/wiki/Distributions#-balto)
+##### Contents
+* [**List of Distributions**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#list-of-distributions)
+* [**Naming Conventions**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#nameing-conventions)
 
-### Greek Mythology Theme
-The Laelaps robotic manipulator is named after the mythical hound Laelaps
- in Greek mythology.
-In that mythology, Laelaps was a hunting dog that always caught its prey.
+---
 
-The distributions will be named after dogs for this theme, in alphabetical order starting with "A". 
-The first distribution is named "Asta". The second will be named "Balto". 
+## List of Distributions
+**Distro Logo** | **Distro** | **Status** | **Release Date** | **EOL Date**
+  -----------   |   ------   |   ------   |   ------------   |   --------
+![Balto][distro_balto] | **Balto** | Planned | June 2016 | June 2018 |
+![Asta][distro_asta] | [**Asta**](https://github.com/roadnarrows-robotics/laelaps/wiki/distro_asta) | In Development | April 2016 | December 2016 |
 
+
+## Naming Conventions
+Each stable release is named of a famous dog, real or fiction.
 
 ### Laelaps &lt; 2.0
 
@@ -45,3 +47,5 @@ the focus of development for this distribution. Features:
 * Simple utilities.
 * GStreamer camera support.
 
+<!-- images -->
+[distro_group]: https://github.com/roadnarrows-robotics/laelaps/wiki/images/distro/DogGroup.png

@@ -49,3 +49,4 @@ the focus of development for this distribution. Features:
 
 <!-- images -->
 [distro_group]: https://github.com/roadnarrows-robotics/laelaps/wiki/images/distro/DogGroup.png
+[distro_asta]: https://github.com/roadnarrows-robotics/laelaps/wiki/images/distro/DogAsta128.png

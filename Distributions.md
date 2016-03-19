@@ -13,7 +13,7 @@ quite unstable. Using this branch is highly discouraged.
 
 ##### Contents
 * [**List of Distributions**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#list-of-distributions)
-* [**Naming Conventions**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#nameing-conventions)
+* [**Mythology &amp; Dogs**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#mythology-themes)
 
 ---
 
@@ -24,7 +24,7 @@ quite unstable. Using this branch is highly discouraged.
 ![Asta][distro_asta] | [**Asta**](https://github.com/roadnarrows-robotics/laelaps/wiki/distro_asta) | In Development | April 2016 | December 2016 |
 
 
-## Naming Conventions
+## Mythology &amp; Dogs
 Each stable release is named of a famous dog, real or fiction.
 
 ### Laelaps &lt; 2.0
@@ -50,3 +50,4 @@ the focus of development for this distribution. Features:
 <!-- images -->
 [distro_group]: https://github.com/roadnarrows-robotics/laelaps/wiki/images/distro/DogGroup.png
 [distro_asta]: https://github.com/roadnarrows-robotics/laelaps/wiki/images/distro/DogAsta128.png
+[distro_balto]: https://github.com/roadnarrows-robotics/laelaps/wiki/images/distro/DogBalto128.png

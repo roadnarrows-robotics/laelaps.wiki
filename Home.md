@@ -1,6 +1,7 @@
 # ![RNLogo][rn_logo] RoadNarrows Laelaps Wiki ![LaelapsLogo][laelaps_logo]
 
 ![Laelaps Banner][laelaps_banner]
+
 Laelaps is a small-scale wheeled robot ideal for academic research and
 light-payload applications. Laelaps is compact and versatile by design,
 yet elegant and agile in its control and maneuverability.

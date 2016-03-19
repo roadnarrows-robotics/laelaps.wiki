@@ -10,8 +10,8 @@ of your newly received Laelaps.
 ## Package Contents
 ![Contents][qs_pkgcontents]
 
-A. Laelaps Robotic Mobile Platform\n
-B. Xbox 360 controller\n
+A. Laelaps Robotic Mobile Platform<br>
+B. Xbox 360 controller<br>
 C. Power Adapter, Ethernet Cable, Xbox Wireless Dongle, WiFi Dongle, 80/20 Mount Hardware
 
 ### Notes:
@@ -48,6 +48,7 @@ controller's BACK button.
 
 ## Top Deck Layout
 ![Top Deck][qs_topdeck]
+
 1. Ethernet
 2. 3x USB 2.0 
 3. Regulated 5V Out

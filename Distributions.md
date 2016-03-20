@@ -13,7 +13,7 @@ quite unstable. Using this branch is highly discouraged.
 
 ##### Contents
 * [**List of Distributions**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#list-of-distributions)
-* [**Mythology &amp; Dogs**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#mythology-themes)
+* [**Mythology &amp; Dogs**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#mythology-dogs)
 
 ---
 
@@ -25,7 +25,17 @@ quite unstable. Using this branch is highly discouraged.
 
 
 ## Mythology &amp; Dogs
-Each stable release is named of a famous dog, real or fiction.
+<em>"Laelaps was a Greek mythological dog who never failed to catch what she was
+hunting. In one version of Laelaps' origin, she was a gift from Zeus to Europa.
+The hound was passed down to King Minos. Procris's husband, Cephalus, decided
+to use the hound to hunt the Teumessian fox, a fox that could never be caught.
+This was a paradox: a dog who always caught his prey versus a fox that could
+never be caught. The chase went on until Zeus, perplexed by their contradictory
+fates, turned both to stone and cast them into the stars as the constellations
+Canis Major (Laelaps) and Canis Minor (the Teumessian fox)"</em> - Wikipedia
+
+In the spirit of Laelaps, each stable release will be named after a famous dog,
+either real or fiction.
 
 ### Laelaps &lt; 2.0
 

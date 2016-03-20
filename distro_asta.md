@@ -16,7 +16,7 @@ It provides basic robotic functionality under ROS.
 ## Prerequisites
 **System** | **Component** | **Branch/Version**
   ------   |   ---------   |   --------------
-Laelaps Robot | Hardware | 2.x (odroid xu4)
+Laelaps Robot | Hardware | &le; 2.1 (odroid xu3); &ge; 2.2 (odroid xu4)
 Laelaps Robot | OS | Ubuntu 14.04 LTS (Trusty) 32-bit armhf</td>
 Laelaps Host | OS | Ubuntu 14.04 LTS (Trusty) 64-bit amd64</td>
 ROS.org | ros-groovy-PACKAGE | indigo

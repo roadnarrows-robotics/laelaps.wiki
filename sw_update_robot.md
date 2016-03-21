@@ -14,7 +14,7 @@ sudo laelaps_service stop
 ```
 The RGB Status LED will begin to flash green to indicate no robotic services.
 
-### &#9654; Step 2: Update RoadNarrows System SDK Dependencies
+### &#9654; Step 2: Update RoadNarrows SDK Dependencies
 RoadNarrows maintains a debian package repository for their core software
 applications, libraries, and interface files.
 
@@ -30,7 +30,7 @@ Upgrade to the latest RoadNarrows packages.
 sudo apt-get upgrade rnr-laelaps-dev rnr-peripherals-dev
 ```
 
-### &#9654; Step 3: Update the Laelaps ROS packages
+### &#9654; Step 3: Update Laelaps ROS
 Do either substep 3.A or 3.B then 3.C.
 
 #### &#10143; 3.A Same Distribution

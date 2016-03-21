@@ -6,12 +6,11 @@
 * Software upgrade requires Laelaps to have network connectivity and
 DNS services.
 
-### &#9654; Step One: Update RoadNarrows System SDK Dependencies
+### &#9654; Step One: Update RoadNarrows SDK Dependencies
 RoadNarrows maintains a debian package repository for their core software
 applications, libraries, and interface files.
-libraries.
-Depending on you Ubuntu configuration, the RoadNarrows System SDK
-packages may be semi-automatically upgraded.
+Depending on you Ubuntu configuration, the RoadNarrows SDKs
+may be semi-automatically upgraded.
 ``` bash
 sudo apt-get update
 ```
@@ -21,7 +20,7 @@ Update the required RoadNarrows packages
 sudo apt-get upgrade rnr-laelaps-dev rnr-peripherals-dev
 ```
 
-### &#9654; Step Two: Installing the Laelaps ROS packages
+### &#9654; Step Two: Update Laelaps ROS
 Do either substep 3.A or 3.B then 3.C.
 
 **&#8658; Note:**
@@ -40,11 +39,11 @@ git pull
 Use `git status` to see which branch a source package is cloned from.
 
 The best way to move to a new branch is to delete the old source packages,
-then clone from the GitHub repository. For the Jasius distribution:
+then clone from the GitHub repository. For the Asta distribution:
 ``` bash
 cd /opt/rnr_ros/src
 rm -fr laelaps
-git clone https://github.com/roadnarrows-robotics/laelaps --branch jasius
+git clone https://github.com/roadnarrows-robotics/laelaps --branch asta
 ``` 
 See 
 [**Distribution Releases**](https://github.com/roadnarrows-robotics/laelaps/wiki/Distributions) for available release branches.

@@ -1,36 +1,48 @@
-# Overview
-Laelaps software installation and update guides.
+# Laelaps Software Installation Guide
 
-### Contents
-* [**Target Update Guide**](https://github.com/roadnarrows-robotics/laelaps/wiki/Target-Update-Guide)
-* [**Host Installation Guide**](https://github.com/roadnarrows-robotics/laelaps/wiki/Host-Installation-Guide)
-* [**Host Update Guide**](https://github.com/roadnarrows-robotics/laelaps/wiki/Host-Update-Guide)
+#### Contents
+* [**Robot Software Installation**](https://github.com/roadnarrows-robotics/laelaps/wiki/sw_install_robot)
+* [**Robot Software Update**](https://github.com/roadnarrows-robotics/laelaps/wiki/sw_update_robot)
+* [**Host Software Installation**](https://github.com/roadnarrows-robotics/laelaps/wiki/sw_install_host)
+* [**Host Software Update**](https://github.com/roadnarrows-robotics/laelaps/wiki/sw_update_host)
+
+---
 
 ## Background
 There are two sets of software specifically developed by RoadNarrows Robotics
-for Laelaps. Both must be kept in sync.
+for Laelaps - RoadNarrows SDK and ROS packages.
+Moreover, since the Laelaps works optimally in a networked 
+environment, RoadNarrows Robotics supports two targets. All must be kept in
+sync for proper operation.
 
-#### RoadNarrows System SDK Packages
-The RoadNarrows System Software Development Kits are development packages
+### Software Matrix
+**Target** | **Software**
+  ------   |  -----------
+Laelaps Embedded Robot | RoadNarrows SDK Packages<br>RoadNarrows ROS Packages
+Laelaps Networked Host | RoadNarrows SDK Packages<br>RoadNarrows ROS Packages
+
+### RoadNarrows SDK Packages
+The RoadNarrows Software Development Kits are development packages
 comprising of binaries, headers, and configuration files.
-For the Laelaps, the SDKs provided the real-time robotic framework.
+For the Laelaps, the SDKs provided the real-time robotic framework and
+are independent of ROS.
 For designers, the SDKs provide a standardize way to develop applications.
 The interfaces are open and are documented on line at
-[RoadNarrows Distro](http://roadnarrows.com/distro).
+[TBD](http://roadnarrows.com).
 Depending on the SDK, the source may or may not be open.
 The SDKs are updated via the <em>'apt-get'</em> Linux mechanism.
 
-#### RoadNarrows ROS Packages
+### RoadNarrows ROS Packages
 The RoadNarrows Robot Operating System packages are open-source software
 specifically designed to make the Laelaps ROS compliant.
 These packages are updated via the <em>'git pull'</em> and
 <em>'catkin_make'</em> mechanisms.
 
-#### The Division of Labor
-The Laelaps software spans both the Laelaps embedded target and the
+### The Division of Labor
+The Laelaps software spans both the Laelaps embedded robot and the
 networked client Linux host platforms. Laelaps works optimally when the
 target functions are allocated to the real-time control of the robot, while the
-hosts provide user interfaces and high-level functions such as navigation
-and vision processing. To recap:
-* Laelaps Embedded Target
-* Laelaps Networked Host Clients(s)
+hosts provide user interfaces and high-level functions such as motion planning
+and vision processing. The targets:
+* Laelaps Embedded Robot
+* Laelaps Networked Hosts

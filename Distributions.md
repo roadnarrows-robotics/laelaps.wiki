@@ -37,26 +37,6 @@ Canis Major (Laelaps) and Canis Minor (the Teumessian fox)"</em> - Wikipedia
 In the spirit of Laelaps, each stable release will be named after a famous dog,
 either real or fiction.
 
-### Laelaps &lt; 2.0
-
-Asta is the first official software release of Laelaps.
-It provides basic robotic functionality under ROS.
-
-
-### Description
-Asta is the very first Laelaps distribution. Basic robotic functionality was
-the focus of development for this distribution. Features:
-* Base line, real-time embedded software. 
-* GitHub repositories.
-* ROS catkin package structure.
-* _**laelaps_control**_ ROS node.
-* _**laelaps_panel**_ ROS node.
-* _**laelaps_teleop**_ ROS node.
-* _**xbox_360**_ ROS node.
-* Boot-up scripts.
-* Simple utilities.
-* GStreamer camera support.
-
 <!-- images -->
 [distro_group]: https://github.com/roadnarrows-robotics/laelaps/wiki/images/distro/DogGroup.png
 [distro_asta]: https://github.com/roadnarrows-robotics/laelaps/wiki/images/distro/DogAsta128.png

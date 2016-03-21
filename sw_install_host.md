@@ -1,25 +1,23 @@
 # Host Software Installation
 
-**Target: Hekateros Networked Host**
+**Target: Laelaps Networked Host**
 
-While the Hekateros software may be executed entirely on the embedded computer
-module (COM) on the Hekateros platform, it is  recommended that users interface
-with the arm through a Host Computer. This page provides detailed configuration
-and installation instructions for the Hekateros ROS interface on a development
-host machine.
+While the Laelaps software may be executed entirely on the embedded computer
+module (COM) of the Laelaps platform, it is  recommended that users interface
+with the robot through a Host Computer. This page provides detailed
+configuration and installation instructions for the Laelaps ROS interface
+on a development host machine.
 
-The Hekateros ROS packages are supported under 64-bit Ubuntu Linux. Effective
-use of the Hekateros software requires a working knowledge of Linux and the
+The Laelaps ROS packages are supported under 64-bit Ubuntu Linux. Effective
+use of the Laelaps software requires a working knowledge of Linux and the
 BASH command line. If you're new to Linux, git/github, or the BASH command line,
 visit these pages first to get your bearings: 
 
 * [Setup Git](https://help.github.com/articles/set-up-git)
 * [linuxcommand.org](http://www.linuxcommand.org/)
 
-**&#8658; Note:** Per each Hekateros host target, the following (subset) installation
-instructions must be performed once.</b>
-
-**&#8658; Note:** For the end-of-life Hekateros hardware versions 1.x, only Ubuntu 12.04 is supported.
+**&#8658; Note:** Per each Laelaps host target, the following (subset)
+of installation instructions must be performed once.</b>
 
 ## Prerequisites
 * Computer with x86_64 (amd64) compatible processors.
@@ -38,12 +36,6 @@ Be sure to install additional utilities for the new _catkin_ build system...
 ``` bash 
 sudo apt-get install python-wstool
 ```
-
-... and the ROS [_MoveIt!_](http://moveit.ros.org/install) motion planning framework...
-``` bash 
-sudo apt-get install ros-indigo-moveit-full
-```
-
 ... _and_ the control-msgs package
 ``` bash 
 sudo apt-get install ros-indigo-control-msgs
@@ -60,7 +52,9 @@ rosdep update
 source /opt/ros/indigo/setup.bash
 ```
 
-**Recommended**: If you want the ROS setup.bash script to be sourced automatically whenever a new terrminal is opened, add the previous command to the end of your .bashrc.
+**Recommended**: If you want the ROS setup.bash script to be sourced
+automatically whenever a new terrminal is opened, add the previous command to
+the end of your .bashrc.
 ``` bash
 echo "source /opt/ros/indigo/setup.bash" >> ~/.bashrc
 ```
@@ -70,10 +64,7 @@ echo "source /opt/ros/indigo/setup.bash" >> ~/.bashrc
 RoadNarrows maintains a debian package repository for their core software
 libraries. 
 
-#### &#9654; Step 3.A: Official Repositories
-
-<b>The RoadNarrows repos have moved!</b>
-
+Setup keys.
 ```bash
 wget -O - http://distro.roadnarrows.com/distro.roadnarrows.key | sudo apt-key add -
 ```
@@ -91,22 +82,7 @@ sudo sh -c "echo 'deb [arch=amd64] http://distro.roadnarrows.com/repo-stable tru
 ``` bash
 sudo sh -c "echo 'deb [arch=amd64] http://distro.roadnarrows.com/repo trusty unstable' > /etc/apt/sources.list.d/rnr.sources.list" 
 ```
-
-#### &#9654; Step 3.B: Legacy Repositories
-
-The RoadNarrows legacy repos. Only use for RoadNarrows robots with 
-gumstix overo processors and Ubuntu 12.04 hosts.
-
-```bash
-wget -O - http://roadnarrows.com/packages.roadnarrows.key | sudo apt-key add -
-```
-
-Add the RoadNarrows repository to your list of apt-get sources
-``` bash
-sudo sh -c "echo 'deb [arch=amd64] http://roadnarrows.com/distro/apt precise main' > /etc/apt/sources.list.d/rnr.sources.list" 
-```
-
-#### &#9654; Apt Update and Install
+#### Apt Update and Install
 
 Update the apt cache
 ``` bash
@@ -115,7 +91,7 @@ sudo apt-get update
 
 Install the required RoadNarrows packages
 ``` bash
-sudo apt-get install rnr-hekateros-dev rnr-peripherals-dev
+sudo apt-get install rnr-laelaps-dev rnr-peripherals-dev
 ```
 
 Also install the python-imaging libraries for GUI support.
@@ -123,10 +99,10 @@ Also install the python-imaging libraries for GUI support.
 sudo apt-get install python-imaging python-imaging-tk
 ```
 
-Finally - You are ready to install the Hekateros ROS packages!!!
+Finally - You are ready to install the Laelaps ROS packages!!!
 
-### &#9654; Step 4: Installing the Hekateros ROS packages
-We recommend overlaying the Hekateros ROS packages on your existing ROS installation using a catkin workspace (see [Catkin Tutorials](http://www.ros.org/wiki/catkin/Tutorials/)).
+### &#9654; Step 4: Installing the Laelaps ROS packages
+We recommend overlaying the Laelaps ROS packages on your existing ROS installation using a catkin workspace (see [Catkin Tutorials](http://www.ros.org/wiki/catkin/Tutorials/)).
 
 Create a directory for your catkin workspace (for example in your home
 directory)
@@ -140,17 +116,18 @@ cd ~/catkin_rnr/src
 catkin_init_workspace
 ```
 
-Clone the required Hekateros ROS packages inside the catkin_rnr/src directory.
-These branches should match the branches on the target Hekateros robot.
+Clone the required Laelaps ROS packages inside the catkin_rnr/src directory.
+These branches should match the branches on the target Laelaps robot.
 
 For the unstable master branch:
 ``` bash
-git clone http://github.com/roadnarrows-robotics/hekateros
-git clone http://github.com/roadnarrows-robotics/peripherals
+git clone https://github.com/roadnarrows-robotics/laelaps
+git clone https://github.com/roadnarrows-robotics/peripherals
 git clone https://github.com/ros-industrial/industrial_core --branch indigo-devel
+git clone https://github.com/bosch-ros-pkg/usb_cam
 ```
 
-Build the Hekateros ROS packages:
+Build the Laelaps ROS packages:
 ``` bash
 cd ~/catkin_rnr
 catkin_make
@@ -185,7 +162,7 @@ unset ros_base ros_ws
 
 ### &#9654; Step 5: Optional Packages
 #### GStreamer
-Hekateros End Effector camera (EECam) default video access uses GStreamer.
+Laelaps End Effector camera (EECam) default video access uses GStreamer.
 GStreamer is a library for constructing mult-media compones, including video
 streaming across a network.
 (See [GStreamer](http://gstreamer.freedesktop.org/).)
@@ -196,8 +173,8 @@ sudo apt-get install gstreamer1.0
 ```
 
 ### &#9654; Step 6: Perform an Installation Sanity Check
-At this point, the Hekateros ROS packages should be installed, and your system
-should be configured. To verify, please run the hekateros_control sanity check
+At this point, the Laelaps ROS packages should be installed, and your system
+should be configured. To verify, please run the laelaps_control sanity check
 procedures.
 
 #### Verify Basic ROS 
@@ -207,24 +184,24 @@ roscore
 ```
 
 Now run the following node. A graphical user interface should pop-up.
-It will not connect to a real Hekateros, so no state information is displayed.
+It will not connect to a real Laelaps, so no state information is displayed.
 But the GUI should be displayed after connected with ``roscore`` services.
 ```bash
-rosrun hekateros_control hek_panel
+rosrun laelaps_control hek_panel
 ```
 
 Now kill (CTRL-C) both ``roscore`` and ``hek_panel``.
 
-#### Verify ROS Connectivity With Hekateros
+#### Verify ROS Connectivity With Laelaps
 For any ROS node to run, the ROS master must be running.
-Each Hekateros is its own ROS master. The environmental variable
+Each Laelaps is its own ROS master. The environmental variable
 **ROS_MASTER_URI** points to desired ROS master.
-Note the Hekateros is assumed to be connected to the LAN/WAN and has the host
-name hekateros.
+Note the Laelaps is assumed to be connected to the LAN/WAN and has the host
+name laelaps.
 ``` bash
-export ROS_MASTER_URI="http://hekateros:11311"
+export ROS_MASTER_URI="http://laelaps:11311"
 ```
-Now rerun the hek_panel and it should automatically connect to the Hekateros and provide active state data and control operations.
+Now rerun the hek_panel and it should automatically connect to the Laelaps and provide active state data and control operations.
 ```bash
-rosrun hekateros_control hek_panel
+rosrun laelaps_control hek_panel
 ```

@@ -1,0 +1,30 @@
+# The Roboot
+![Distros][distro_group]
+
+<em>We're not computers, Sebastion, we're physical."</em> - Roy Batty from
+<b>Blade Runner</b>
+
+Unlike running or coding a pure software application where minimum
+understanding of the underlining hardware and physics is required,
+the fields of robotics require deep understanding to be effective.
+Robots have to operate under the annoying constraints of
+energy (kinetic, potential, electrical, and chemical), power,
+inertia and momentum (linear and angular), velocity, acceleration, temperature,
+etc.
+
+Moreover, robotics must accomodate accuators with varying performance properties
+and sensors that provide noisy precision and accuracy readings.
+
+Robots live in a bumpily world.
+
+##### Contents
+
+---
+
+## System Hardware Reference
+### Hardware 2.1
+[![SysHwRev2.1][sys_hw_ref_small_2_1]][sys_hw_ref_2_1]
+
+<!-- images -->
+[sys_hw_ref_small_2_1]: https://github.com/roadnarrows-robotics/laelaps/wiki/images/SysHwRefSmall_2_1.png
+[sys_hw_ref_2_1]: https://github.com/roadnarrows-robotics/laelaps/wiki/images/SysHwRef_2_1.png

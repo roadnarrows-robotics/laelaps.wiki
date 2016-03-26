@@ -1,5 +1,5 @@
 ![RNLogo][rn_logo]
-<em>_____________________RoadNarrows Robotics</em>
+__________________________ _RoadNarrows Robotics_ __________________________
 ![LaelapsLogo][laelaps_logo]</div>
 
 <!-- images -->

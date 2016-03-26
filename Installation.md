@@ -1,5 +1,4 @@
 # Laelaps Software Installation Guide
-##### Navigation
 &#8962; [**Home**](https://github.com/roadnarrows-robotics/laelaps/wiki)<br>
 &#128196; [**Robot Software Installation**](https://github.com/roadnarrows-robotics/laelaps/wiki/sw_install_robot)<br>
 &#128196; [**Robot Software Update**](https://github.com/roadnarrows-robotics/laelaps/wiki/sw_update_robot)<br>

@@ -1,5 +1,4 @@
 # Laelaps Distributions
-##### Navigation
 &#8962; [**Home**](https://github.com/roadnarrows-robotics/laelaps/wiki)<br>
 &#167; [**List of Distributions**](https://github.com/roadnarrows-robotics/laelaps/wiki/Distributions#list-of-distributions)<br>
 &#167; [**Mythology &amp; Dogs**](https://github.com/roadnarrows-robotics/laelaps/wiki/Distributions#mythology--dogs)<br>

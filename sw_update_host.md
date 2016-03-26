@@ -1,4 +1,6 @@
 # Host Software Updates
+&#8962; [**Home**](https://github.com/roadnarrows-robotics/laelaps/wiki)<br>
+&#8678; [**Back**](https://github.com/roadnarrows-robotics/laelaps/wiki/Installation)<br>
 
 **Target: Laelaps Networked Host**
 

@@ -1,4 +1,4 @@
-# The Roboot
+# The Robot
 ![Distros][distro_group]
 
 <em>We're not computers, Sebastion, we're physical."</em> - Roy Batty from

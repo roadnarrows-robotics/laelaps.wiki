@@ -19,6 +19,7 @@ And what's the difference between precision and accuracy?
 Robots live in a bumpily world.
 
 ##### Contents
+&nbsp; | &nbsp;
 - | - 
 &#167; | [**Hardware 2.1**](https://github.com/roadnarrows-robotics/hekateros/wiki/therobot#hardware-21)
 

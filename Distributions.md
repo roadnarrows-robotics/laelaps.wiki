@@ -12,8 +12,8 @@ The <em><b>master</b></em> branch has major development activity and can be
 quite unstable. Using this branch is highly discouraged.
 
 ##### Contents
-* [**List of Distributions**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#list-of-distributions)
-* [**Mythology &amp; Dogs**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#mythology-dogs)
+* [**List of Distributions**](https://github.com/roadnarrows-robotics/laelaps/wiki/Distributions#list-of-distributions)
+* [**Mythology &amp; Dogs**](https://github.com/roadnarrows-robotics/laelaps/wiki/Distributions#mythology-dogs)
 
 ---
 

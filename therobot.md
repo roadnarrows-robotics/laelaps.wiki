@@ -18,9 +18,9 @@ And what's the difference between precision and accuracy?
 
 Robots live in a bumpily world.
 
-##### Contents
-* &#167; | [**System Hardware Reference**](https://github.com/roadnarrows-robotics/laelaps/wiki/therobot#system-hardware-reference)
-  * &#167; | [**Hardware 2.1**](https://github.com/roadnarrows-robotics/laelaps/wiki/therobot#hardware-21)
+<b>Contents</b>
+&#167; [**System Hardware Reference**](https://github.com/roadnarrows-robotics/laelaps/wiki/therobot#system-hardware-reference)
+  * [**Hardware 2.1**](https://github.com/roadnarrows-robotics/laelaps/wiki/therobot#hardware-21)
 
 ---
 

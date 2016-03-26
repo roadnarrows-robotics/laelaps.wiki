@@ -1,4 +1,8 @@
 # Laelaps Distributions
+##### Contents
+&#167; [**List of Distributions**](https://github.com/roadnarrows-robotics/laelaps/wiki/Distributions#list-of-distributions)<br>
+&#167; [**Mythology &amp; Dogs**](https://github.com/roadnarrows-robotics/laelaps/wiki/Distributions#mythology--dogs)<br>
+
 ![Distros][distro_group]
 
 Laelaps ROS distributions are managed by the <em>git</em> branch facilities on
@@ -10,12 +14,6 @@ to the branch until end-of-life.
 
 The <em><b>master</b></em> branch has major development activity and can be
 quite unstable. Using this branch is highly discouraged.
-
-##### Contents
-* [**List of Distributions**](https://github.com/roadnarrows-robotics/laelaps/wiki/Distributions#list-of-distributions)
-* [**Mythology &amp; Dogs**](https://github.com/roadnarrows-robotics/laelaps/wiki/Distributions#mythology--dogs)
-
----
 
 ## List of Distributions
 **Distro Logo** | **Distro** | **Status** | **Release Date** | **EOL Date**

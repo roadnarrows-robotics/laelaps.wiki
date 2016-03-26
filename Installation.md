@@ -1,9 +1,9 @@
 # Laelaps Software Installation Guide
 ##### Contents
-* [**&#128196; Robot Software Installation**](https://github.com/roadnarrows-robotics/laelaps/wiki/sw_install_robot)
-* [**Robot Software Update**](https://github.com/roadnarrows-robotics/laelaps/wiki/sw_update_robot)
-* [**Host Software Installation**](https://github.com/roadnarrows-robotics/laelaps/wiki/sw_install_host)
-* [**Host Software Update**](https://github.com/roadnarrows-robotics/laelaps/wiki/sw_update_host)
+&#128196; [**Robot Software Installation**](https://github.com/roadnarrows-robotics/laelaps/wiki/sw_install_robot)<br>
+&#128196; [**Robot Software Update**](https://github.com/roadnarrows-robotics/laelaps/wiki/sw_update_robot)<br>
+&#128196; [**Host Software Installation**](https://github.com/roadnarrows-robotics/laelaps/wiki/sw_install_host)<br>
+&#128196; [**Host Software Update**](https://github.com/roadnarrows-robotics/laelaps/wiki/sw_update_host)<br>
 
 ## Background
 There are two sets of software specifically developed by RoadNarrows Robotics

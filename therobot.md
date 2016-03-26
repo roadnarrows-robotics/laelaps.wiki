@@ -1,5 +1,5 @@
 # The Robot
-![Distros][distro_group]
+![Banner][banner]
 
 <em>We're not computers, Sebastion, we're physical."</em> - Roy Batty from
 <b>Blade Runner</b>
@@ -12,12 +12,16 @@ energy (kinetic, potential, electrical, and chemical), power,
 inertia and momentum (linear and angular), velocity, acceleration, temperature,
 etc.
 
-Moreover, robotics must accomodate accuators with varying performance properties
-and sensors that provide noisy precision and accuracy readings.
+Moreover, robotics must accomodate accuators with varying performance parameters
+and sensors that provide noisy, sometimes conflicting readings.
+And what's the difference between precision and accuracy?
 
 Robots live in a bumpily world.
 
 ##### Contents
+<div  style="font-size:-1;">
+this is a test of smaller font
+</div>
 
 ---
 

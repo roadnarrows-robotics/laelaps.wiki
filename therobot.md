@@ -1,4 +1,8 @@
 # The Robot
+##### Contents
+* [**&#167; System Hardware Reference**](https://github.com/roadnarrows-robotics/laelaps/wiki/therobot#system-hardware-reference)<br>
+  * [**Hardware 2.1**](https://github.com/roadnarrows-robotics/laelaps/wiki/therobot#hardware-21)
+
 ![Banner][banner]
 
 <em>We're not computers, Sebastion, we're physical."</em> - Roy Batty from
@@ -17,12 +21,6 @@ and sensors that provide noisy, sometimes conflicting readings.
 And what's the difference between precision and accuracy?
 
 Robots live in a bumpily world.
-
-##### Contents
-* [**&#167; System Hardware Reference**](https://github.com/roadnarrows-robotics/laelaps/wiki/therobot#system-hardware-reference)<br>
-  * [**Hardware 2.1**](https://github.com/roadnarrows-robotics/laelaps/wiki/therobot#hardware-21)
-
----
 
 ## System Hardware Reference
 ### Hardware 2.1

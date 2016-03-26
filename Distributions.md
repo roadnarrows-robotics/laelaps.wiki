@@ -13,7 +13,7 @@ quite unstable. Using this branch is highly discouraged.
 
 ##### Contents
 * [**List of Distributions**](https://github.com/roadnarrows-robotics/laelaps/wiki/Distributions#list-of-distributions)
-* [**Mythology &amp; Dogs**](https://github.com/roadnarrows-robotics/laelaps/wiki/Distributions#mythology-dogs)
+* [**Mythology &amp; Dogs**](https://github.com/roadnarrows-robotics/laelaps/wiki/Distributions#mythology--dogs)
 
 ---
 

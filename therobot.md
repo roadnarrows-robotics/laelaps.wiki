@@ -1,5 +1,6 @@
 # The Robot
-##### Contents
+##### Navigation
+&#8962; [**Home**](https://github.com/roadnarrows-robotics/laelaps/wiki)<br>
 &#167; [**System Hardware Reference**](https://github.com/roadnarrows-robotics/laelaps/wiki/therobot#system-hardware-reference)<br>
 
 ![Banner][banner]

@@ -19,9 +19,8 @@ And what's the difference between precision and accuracy?
 Robots live in a bumpily world.
 
 ##### Contents
-<div  style="font-size:50%;">
-this is a test of smaller font
-</div>
+- | - 
+&#167; | [**Hardware 2.1**](https://github.com/roadnarrows-robotics/hekateros/wiki/therobot#hardware-21)
 
 ---
 

@@ -1,6 +1,6 @@
 # Robot Software Installation
-&#127968; [**Home**](https://github.com/roadnarrows-robotics/laelaps/wiki)<br>
-&#129191; [**Back**](https://github.com/roadnarrows-robotics/laelaps/wiki/Installation)<br>
+&#8962; [**Home**](https://github.com/roadnarrows-robotics/laelaps/wiki)<br>
+&#8678; [**Back**](https://github.com/roadnarrows-robotics/laelaps/wiki/Installation)<br>
 
 **Target: Laelaps Embedded Robot**
 

@@ -1,7 +1,7 @@
 # Change Log
 
 ## 2016.03.09
-### Issue: Xbox360 hot plug-in
+### Issue: Xbox360 hot plug-in failure
 ##### Problem
 Sometimes the xbox_360 daemon process misses the event of an Xbox360 being
 plugged into a powered on, operational robot.
@@ -15,5 +15,5 @@ event and opening the Xbox360 device resolved the problem.
 resolved
 ##### Software Components 
 RoadNarrows ROS hid xbox_360 daemon/ROS node.
-##### Distrubution
+##### Distrubutions
 master

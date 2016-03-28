@@ -15,5 +15,5 @@ event and opening the Xbox360 device resolved the problem.
 resolved
 ##### Software Components 
 RoadNarrows ROS hid xbox_360 daemon/ROS node.
-##### Distrubutions
+##### Distributions
 master

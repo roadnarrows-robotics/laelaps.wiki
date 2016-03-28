@@ -5,7 +5,7 @@ _RoadNarrows Robotics Laelaps_
 ![LaelapsLogo][laelaps_logo]
 
 <!-- images -->
-[rn_logo]: https://github.com/roadnarrows-robotics/laelaps/wiki/images/RNLogo.png
+[rn_logo]: https://github.com/roadnarrows-robotics/laelaps/wiki/images/RNLogo48.png
 
 [laelaps_logo]: https://github.com/roadnarrows-robotics/laelaps/wiki/images/icons/icon_laelaps_logo.png
 

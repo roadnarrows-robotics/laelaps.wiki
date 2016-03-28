@@ -1,6 +1,7 @@
 # The Robot
 &#8962; [**Home**](https://github.com/roadnarrows-robotics/laelaps/wiki)<br>
 &#167; [**System Hardware Reference**](https://github.com/roadnarrows-robotics/laelaps/wiki/therobot#system-hardware-reference)<br>
+&#167; [**System Software Reference**](https://github.com/roadnarrows-robotics/laelaps/wiki/therobot#system-software-reference)<br>
 
 ![Banner][banner]
 
@@ -26,10 +27,10 @@ Robots live in a bumpily world.
 [![SysHwRev2.1][sys_hw_ref_small_2_1]][sys_hw_ref_2_1]
 
 ## System Software Reference
-### Software 2.0
+### Software Default Configuration
 [![SysSwRev2.0][sys_sw_ref_small_2_0]][sys_sw_ref_2_0]
 
-### Software Alternative Example
+### Software Alternative Configuration Example
 [![SysSwAltExample][sys_sw_ref_alt_small]][sys_sw_ref_alt]
 
 

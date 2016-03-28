@@ -1,6 +1,5 @@
-![RNLogo][rn_logo]
-____________________________ _RoadNarrows Robotics_ ____________________________
-![LaelapsLogo][laelaps_logo]</div>
+![RNLogo][rn_logo] | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; _RoadNarrows Robotics Laelaps_ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | ![LaelapsLogo][laelaps_logo]
+--- | --- | ---
 
 <!-- images -->
 [rn_logo]: https://github.com/roadnarrows-robotics/laelaps/wiki/images/RNLogo48.png

@@ -25,6 +25,24 @@ Robots live in a bumpily world.
 ### Hardware 2.1
 [![SysHwRev2.1][sys_hw_ref_small_2_1]][sys_hw_ref_2_1]
 
+## System Software Reference
+### Software 2.0
+[![SysSwRev2.0][sys_sw_ref_small_2_0]][sys_sw_ref_2_0]
+
+### Software Alternative Example
+[![SysSwAltExample][sys_sw_ref_alt_small]][sys_sw_ref_alt]
+
+
 <!-- images -->
 [sys_hw_ref_small_2_1]: https://github.com/roadnarrows-robotics/laelaps/wiki/images/SysHwRefSmall_2_1.png
+
 [sys_hw_ref_2_1]: https://github.com/roadnarrows-robotics/laelaps/wiki/images/SysHwRef_2_1.png
+
+[sys_sw_ref_small_2_0]: https://github.com/roadnarrows-robotics/laelaps/wiki/images/SysSwRefSmall_2_0.png
+
+[sys_sw_ref_2_0]: https://github.com/roadnarrows-robotics/laelaps/wiki/images/SysSwRef_2_0.png
+
+[sys_sw_ref_alt_small]: https://github.com/roadnarrows-robotics/laelaps/wiki/images/SysSwRefAltExampleSmall.png
+
+[sys_sw_ref_alt]: https://github.com/roadnarrows-robotics/laelaps/wiki/images/SysSwRefAltExample.png
+

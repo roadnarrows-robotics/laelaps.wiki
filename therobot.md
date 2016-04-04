@@ -2,6 +2,7 @@
 &#8962; [**Home**](https://github.com/roadnarrows-robotics/laelaps/wiki)<br>
 &#167; [**System Hardware Reference**](https://github.com/roadnarrows-robotics/laelaps/wiki/therobot#system-hardware-reference)<br>
 &#167; [**System Software Reference**](https://github.com/roadnarrows-robotics/laelaps/wiki/therobot#system-software-reference)<br>
+&#167; [**Library liblaelaps Reference**](https://github.com/roadnarrows-robotics/laelaps/wiki/therobot#library-laelaps-reference)<br>
 
 ![Banner][banner]
 
@@ -33,6 +34,10 @@ Robots live in a bumpily world.
 ### Software Alternative Configuration Example
 [![SysSwAltExample][sys_sw_ref_alt_small]][sys_sw_ref_alt]
 
+## Library liblaelaps Reference
+### Version 2.1
+[![liblaelaps][liblaelaps_small]][liblaelaps]
+
 
 <!-- images -->
 [sys_hw_ref_small_2_1]: https://github.com/roadnarrows-robotics/laelaps/wiki/images/SysHwRefSmall_2_1.png
@@ -47,3 +52,6 @@ Robots live in a bumpily world.
 
 [sys_sw_ref_alt]: https://github.com/roadnarrows-robotics/laelaps/wiki/images/SysSwRefAltExample.png
 
+[liblaelaps_small]: https://github.com/roadnarrows-robotics/laelaps/wiki/images/LibLaelapsRef.png
+
+[liblaelaps]: https://github.com/roadnarrows-robotics/laelaps/wiki/images/LibLaelapsRefSmall.png

@@ -52,6 +52,6 @@ Robots live in a bumpily world.
 
 [sys_sw_ref_alt]: https://github.com/roadnarrows-robotics/laelaps/wiki/images/SysSwRefAltExample.png
 
-[liblaelaps_small]: https://github.com/roadnarrows-robotics/laelaps/wiki/images/LibLaelapsRef.png
+[liblaelaps_small]: https://github.com/roadnarrows-robotics/laelaps/wiki/images/LibLaelapsRefSmall.png
 
-[liblaelaps]: https://github.com/roadnarrows-robotics/laelaps/wiki/images/LibLaelapsRefSmall.png
+[liblaelaps]: https://github.com/roadnarrows-robotics/laelaps/wiki/images/LibLaelapsRef.png

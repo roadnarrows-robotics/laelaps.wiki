@@ -1,9 +1,9 @@
 # Laelaps Quick Start Guide
 &#8962; [**Home**](https://github.com/roadnarrows-robotics/laelaps/wiki)<br>
 &#167; [**Package Contents**](https://github.com/roadnarrows-robotics/laelaps/wiki/quick_start#package-contents)<br>
-&#167; [**Instructions**](https://github.com/roadnarrows-robotics/laelaps/wiki/quick_start#standalon-mode-quick-start-instructions)<br>
+&#167; [**Instructions**](https://github.com/roadnarrows-robotics/laelaps/wiki/quick_start#standalone-mode-quick-start-instructions)<br>
 &#167; [**Warnings**](https://github.com/roadnarrows-robotics/laelaps/wiki/quick_start#warnings)<br>
-&#167; [**Warnings**](https://github.com/roadnarrows-robotics/laelaps/wiki/quick_start#legal-information)<br>
+&#167; [**Legal**](https://github.com/roadnarrows-robotics/laelaps/wiki/quick_start#legal-information)<br>
 
 ![Banner][qs_banner]
 

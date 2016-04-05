@@ -5,10 +5,10 @@
 **Target: Laelaps Embedded Robot**
 
 The Laelaps mobile robot is shipped pre-packaged with the requisite
-software and configuration. However, RoadNarrows repositories have moved to a
-new hosting service as of March 11, 2016. So, for the Laelaps robots shipped
-pre-configured for updates from the old repositories, the following steps are
-necessary.
+software and configuration.
+**However for robots shipped prior to April 2016 the official ROS and
+RoadNarrows SDK repositories have moved and, therefore, re-installation is
+required**
 
 ### Prerequisites
 * All commands below execute on target via a direct connection (HDMI monitor,
@@ -16,8 +16,21 @@ USB keyboard, and USB mouse) or via an ssh window.
 * Software installation requires Laelaps to have network connectivity and DNS
 services.
 
-### &#9654; Step 0. Verify Repository Sources
-First test if Steps 1-4 are necessary.
+### &#9654; Step A. Verify Official ROS Installation Repository Sources
+Test if ROS needs to be re-installed.
+```bash
+cat /etc/apt/sources.list.d/ros-latest.list
+```
+
+If the contents of the file point to repositories at namniart.com, 
+such as the output `deb http://packages.namniart.com/repos/ros trusty main`,
+then an uninstall and install of the official ROS packages are required. 
+
+Follow these instructions:
+[**Re-Install ROS**](https://github.com/roadnarrows-robotics/laelaps/wiki/sw_reinstall_ros)>.
+
+### &#9654; Step B. Verify RoadNarrows SDK Repository Sources
+Test if 
 ```bash
 cat /etc/apt/sources.list.d/rnr.sources.list
 ```
@@ -33,13 +46,13 @@ wget -O - http://distro.roadnarrows.com/distro.roadnarrows.key | sudo apt-key ad
 
 ### &#9654; Step 2. Setup your sources.list
 
-#### 2.A Stable repository
+#### 2.1 Stable repository
 
 ``` bash
 sudo sh -c "echo 'deb [arch=armhf] http://distro.roadnarrows.com/repo-stable trusty main' > /etc/apt/sources.list.d/rnr.sources.list" 
 ```
 
-#### 2.B Unstable repository (Not Recommended)
+#### 2.2 Unstable repository (Not Recommended)
 
 ``` bash
 sudo sh -c "echo 'deb [arch=armhf] http://distro.roadnarrows.com/repo trusty unstable' > /etc/apt/sources.list.d/rnr.sources.list" 

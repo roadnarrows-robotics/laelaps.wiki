@@ -7,6 +7,7 @@
 
 Laelaps software installation and update guides.
 
+## &#9888; Repository Purgatory
 **For robots shipped between January 2015 and April 2016 the official ROS and
 RoadNarrows SDK repositories have moved and, therefore, re-installation is
 required**

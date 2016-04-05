@@ -2,7 +2,7 @@
 &#8962; [**Home**](https://github.com/roadnarrows-robotics/laelaps/wiki)<br>
 &#167; [**System Hardware Reference**](https://github.com/roadnarrows-robotics/laelaps/wiki/therobot#system-hardware-reference)<br>
 &#167; [**System Software Reference**](https://github.com/roadnarrows-robotics/laelaps/wiki/therobot#system-software-reference)<br>
-&#167; [**Library liblaelaps Reference**](https://github.com/roadnarrows-robotics/laelaps/wiki/therobot#library-laelaps-reference)<br>
+&#167; [**Library liblaelaps Reference**](https://github.com/roadnarrows-robotics/laelaps/wiki/therobot#library-liblaelaps-reference)<br>
 
 ![Banner][banner]
 

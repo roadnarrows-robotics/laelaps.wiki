@@ -13,7 +13,7 @@ necessary.
 ### Prerequisites
 * All commands below execute on target via a direct connection (HDMI monitor,
 USB keyboard, and USB mouse) or via an ssh window.
-* Software upgrade requires Laelaps to have network connectivity and DNS
+* Software installation requires Laelaps to have network connectivity and DNS
 services.
 
 ### &#9654; Step 0. Verify Repository Sources

@@ -1,18 +1,17 @@
 # Laelaps Software Installation Guide
 &#8962; [**Home**](https://github.com/roadnarrows-robotics/laelaps/wiki)<br>
-&#128196; [**Robot Software Installation**](https://github.com/roadnarrows-robotics/laelaps/wiki/sw_install_robot)<br>
+&#9112; [**Robot Software Installation**](https://github.com/roadnarrows-robotics/laelaps/wiki/sw_install_robot)<br>
 &#128196; [**Robot Software Update**](https://github.com/roadnarrows-robotics/laelaps/wiki/sw_update_robot)<br>
 &#128196; [**Host Software Installation**](https://github.com/roadnarrows-robotics/laelaps/wiki/sw_install_host)<br>
 &#128196; [**Host Software Update**](https://github.com/roadnarrows-robotics/laelaps/wiki/sw_update_host)<br>
 
 Laelaps software installation and update guides.
 
-## &#9888; Repository Purgatory
+## &#9762; Repository Purgagory
 **For robots shipped between January 2015 and April 2016 the official ROS and
 RoadNarrows SDK repositories have moved and, therefore, re-installation is
-required**
-
-[**Software Re-Install**](https://github.com/roadnarrows-robotics/laelaps/wiki/sw_update_host)<br>
+required. Please execute the one-time steps at:**
+[**software re-install**](https://github.com/roadnarrows-robotics/laelaps/wiki/sw_reinstall)<br>
 
 ## Background
 There are two sets of software specifically developed by RoadNarrows Robotics

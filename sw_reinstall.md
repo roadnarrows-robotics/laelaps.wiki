@@ -16,7 +16,7 @@ services.
 The Ubuntu ARM ROS repository was sited as `namniart.com`, but is now located
 under the ROS organization web site.
 
-### &#9654; Step 0. Verify official ROS installation repository sources
+### &#9654; 0. Verify official ROS installation repository sources
 Test if ROS needs to be re-installed.
 ```bash
 cat /etc/apt/sources.list.d/ros-latest.list
@@ -29,14 +29,14 @@ If the contents of the file point to repositories at namniart.com,
 such as the output `http://packages.namniart.com/repos/ros trusty main`,
 then an uninstall and install of the official ROS packages are required. 
 
-### &#9654; Step 1. Remove the old installed ROS
+### &#9654; 1. Remove the old installed ROS
 ```bash
 sudo apt-get remove ros-indigo-*
 sudo apt-get remove python-ros*
 sudo apt-get autoremove
 ```
 
-### &#9654; Step 2. Install the new official ROS
+### &#9654; 2. Install the new official ROS
 Follow instuction on official web site
 [instructions](http://wiki.ros.org/indigo/Installation/UbuntuARM).
 
@@ -49,7 +49,7 @@ sudo apt-get install ros-indigo-camera-info-manager
 ## RoadNarrows SDK Repository
 **Targets**: Laelaps Embedded Robot and Laelaps Networked Host
 
-### &#9654; Step 0. Verify RoadNarrows SDK repository sources
+### &#9654; 0. Verify RoadNarrows SDK repository sources
 Test if SDKs need to be re-installed.
 ```bash
 cat /etc/apt/sources.list.d/rnr.sources.list
@@ -61,40 +61,40 @@ If the contents of the file point to repositories at
 `http://roadnarrows.com/distro/...`
 then an uninstall and install of the RoadNarrows SDK packages are required. 
 
-If there is no file, skip Step 1.
+If there is no file, skip step 1.
 
-### &#9654; Step 1. Remove the old installed RNR SDKs
+### &#9654; 1. Remove the old installed RNR SDKs
 ```bash
 sudo apt-get remove rnr-*-dev
 sudo apt-get autoremove
 ```
 
-### &#9654; Step 2. Setup your keys
+### &#9654; 2. Setup your keys
 ```bash
 wget -O - http://distro.roadnarrows.com/distro.roadnarrows.key | sudo apt-key add -
 ```
 
-### &#9654; Step 3. Setup your sources.list
+### &#9654; 3. Setup your sources.list
 
-#### 3.1 Stable repository
+#### &#10143; 3.1 Stable repository
 
 ``` bash
 sudo sh -c "echo 'deb [arch=armhf] http://distro.roadnarrows.com/repo-stable trusty main' > /etc/apt/sources.list.d/rnr.sources.list" 
 ```
 
-#### 3.2 Unstable repository (not recommended)
+#### &#10143; 3.2 Unstable repository (not recommended)
 
 ``` bash
 sudo sh -c "echo 'deb [arch=armhf] http://distro.roadnarrows.com/repo trusty unstable' > /etc/apt/sources.list.d/rnr.sources.list" 
 ```
 
-### &#9654; Step 4. Resynchronize package index files
+### &#9654; 4. Resynchronize package index files
 Update apt cache.
 ``` bash
 sudo apt-get update
 ```
 
-### &#9654; Step 5. Install RNR SDKs
+### &#9654; 5. Install RNR SDKs
 Install the required RoadNarrows packages.
 ``` bash
 sudo apt-get install rnr-laelaps-dev rnr-peripherals-dev

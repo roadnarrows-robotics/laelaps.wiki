@@ -19,27 +19,27 @@ services.
 wget -O - http://distro.roadnarrows.com/distro.roadnarrows.key | sudo apt-key add -
 ```
 
-### &#9654; 2 Setup your sources.list
+### &#9654; 2. Setup your sources.list
 
-#### 2.1 Stable repository
+#### &#10143; 2.1 Stable repository
 
 ``` bash
 sudo sh -c "echo 'deb [arch=armhf] http://distro.roadnarrows.com/repo-stable trusty main' > /etc/apt/sources.list.d/rnr.sources.list" 
 ```
 
-#### 2.2 Unstable repository (Not Recommended)
+#### &#10143; 2.2 Unstable repository (Not Recommended)
 
 ``` bash
 sudo sh -c "echo 'deb [arch=armhf] http://distro.roadnarrows.com/repo trusty unstable' > /etc/apt/sources.list.d/rnr.sources.list" 
 ```
 
-### &#9654; 3 Apt Update
+### &#9654; 3. Apt Update
 Update the apt cache.
 ``` bash
 sudo apt-get update
 ```
 
-### &#9654; 4 Apt Install RNR SDKs
+### &#9654; 4. Apt Install RNR SDKs
 Install the required RoadNarrows packages.
 ``` bash
 sudo apt-get install rnr-laelaps-dev rnr-peripherals-dev

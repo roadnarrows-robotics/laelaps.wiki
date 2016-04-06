@@ -7,7 +7,7 @@
 
 Laelaps software installation and update guides.
 
-## &#9762; Repository Purgagory
+## &#9762; Repository Purgatory
 **For robots shipped between January 2015 and April 2016 the official ROS and
 RoadNarrows SDK repositories have moved and, therefore, re-installation is
 required. Please execute the one-time steps at:**
@@ -32,7 +32,7 @@ comprising of binaries, headers, and configuration files.
 For the Laelaps, the SDKs provided the real-time robotic framework and
 are independent of ROS.
 For designers, the SDKs provide a standardize way to develop applications.
-The interfaces are open and are documented on line at
+The interfaces are open and have on-line documentions at
 [TBD](http://roadnarrows.com).
 Depending on the SDK, the source may or may not be open.
 The SDKs are updated via the <em>'apt-get'</em> Linux mechanism.

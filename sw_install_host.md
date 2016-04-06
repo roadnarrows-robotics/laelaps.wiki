@@ -73,13 +73,13 @@ wget -O - http://distro.roadnarrows.com/distro.roadnarrows.key | sudo apt-key ad
 
 Add the RoadNarrows repository to your list of apt-get sources
 
-##### Stable
+##### Step 3.1: Stable
 
 ``` bash
 sudo sh -c "echo 'deb [arch=amd64] http://distro.roadnarrows.com/repo-stable trusty main' > /etc/apt/sources.list.d/rnr.sources.list" 
 ```
 
-##### Unstable
+##### Step 3.2: Unstable
 
 ``` bash
 sudo sh -c "echo 'deb [arch=amd64] http://distro.roadnarrows.com/repo trusty unstable' > /etc/apt/sources.list.d/rnr.sources.list" 

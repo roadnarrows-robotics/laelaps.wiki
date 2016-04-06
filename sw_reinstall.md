@@ -13,8 +13,8 @@ services.
 ## ROS Official Repository
 **Targets**: Laelaps Embedded Robot only
 
-The Ubuntu ARM ROS repository was as `namniart.com`, but is now located under
-the ROS organization web site.
+The Ubuntu ARM ROS repository was sited as `namniart.com`, but is now located
+under the ROS organization web site.
 
 ### &#9654; Step 0. Verify official ROS installation repository sources
 Test if ROS needs to be re-installed.
@@ -26,7 +26,7 @@ If the contents point to repositories at
 then no ROS re-installation is required.
 
 If the contents of the file point to repositories at namniart.com, 
-such as the output `deb http://packages.namniart.com/repos/ros trusty main`,
+such as the output `http://packages.namniart.com/repos/ros trusty main`,
 then an uninstall and install of the official ROS packages are required. 
 
 ### &#9654; Step 1. Remove the old installed ROS
@@ -89,6 +89,7 @@ sudo sh -c "echo 'deb [arch=armhf] http://distro.roadnarrows.com/repo trusty uns
 ```
 
 ### &#9654; Step 4. Resynchronize package index files
+Update apt cache.
 ``` bash
 sudo apt-get update
 ```

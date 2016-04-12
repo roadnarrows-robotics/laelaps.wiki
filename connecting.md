@@ -7,6 +7,7 @@
 
 ## User Accounts
 Laelaps comes configured with three user accounts.
+
 User Name | Password | Sudo | Notes
 --------- | -------- | ---- | -----
 robot | tobor | yes | 

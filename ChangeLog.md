@@ -3,8 +3,9 @@
 ## 2016.04.13
 ### Issue: Motor encoder values miscalculated
 ##### Behavior
-The motor encoders often displayed widely range values. Since the robot odometer
-is determined by the encoders, the odometer calculation was also in error.
+The motor encoders often displayed widely ranging values. Since the robot
+odometer is determined by the encoders, the odometer calculation was also in
+error.
 ##### Solution
 Each motor encoder is a 32-bit unsigned value plus an associated 8-bit status
 byte. The encoder wraps modulo 2^32. The status byte indicates motor direction
@@ -12,11 +13,10 @@ and underflow/overflow conditions. The mirrored software encoder is a 64-bit
 sign value. After reverse engineering the RoboClaw encoder message, there
 were two errors discovered.
 * The modulo arithmetic, based on motor direction, was wrong.
-* The 32-bit encoder,status byte 2-tuple should be atomically kept insync by
+* The encoder,status 2-tuple should be atomically kept insync by
 the firmware but this is not always the case. During a sharp velocity change
 (e.g. stopping) the velocity pid will rightly try to back drive.
-The status byte will indicate the _desired_ direction, not the
-actual.
+The status byte will indicate the _desired_ direction, not the _actual_.
 
 ##### State
 resolved

@@ -6,4 +6,5 @@
 * [**Distributions**](https://github.com/roadnarrows-robotics/laelaps/wiki/Distributions)
 * [**Installation**](https://github.com/roadnarrows-robotics/laelaps/wiki/Installation)
 * [**The Robot**](https://github.com/roadnarrows-robotics/laelaps/wiki/therobot)
+* [**ROS**](https://github.com/roadnarrows-robotics/laelaps/wiki/ROS.md)
 * [**Gallery**](https://github.com/roadnarrows-robotics/laelaps/wiki/gallery)

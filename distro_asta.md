@@ -1,4 +1,6 @@
 # Laelaps Asta Distribution
+&#8962; [**Home**](https://github.com/roadnarrows-robotics/laelaps/wiki)<br>
+&#8678; [**Back**](https://github.com/roadnarrows-robotics/laelaps/wiki/Distribution)<br>
 
 ![Asta][logo_asta]
 
@@ -8,6 +10,9 @@ pet dog "Asta" in the 1934 detective comedy The Thin Man, starring
 William Powell and Myrna Loy."</em> - Wikipedia
 
 Isn't he cute?
+
+## Status
+Released
 
 ## Brief
 Asta is the first official software release of Laelaps.

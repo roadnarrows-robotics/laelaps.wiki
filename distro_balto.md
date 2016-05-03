@@ -1,4 +1,6 @@
 # Laelaps Balto Distribution
+&#8962; [**Home**](https://github.com/roadnarrows-robotics/laelaps/wiki)<br>
+&#8678; [**Back**](https://github.com/roadnarrows-robotics/laelaps/wiki/Distribution)<br>
 
 ![Balto][logo_balto]
 
@@ -8,6 +10,9 @@ was transported from Anchorage, Alaska, to Nenana, Alaska, by train and then to
 Nome by dog sled to combat an outbreak of the disease."</em> - Wikipedia
 
 What a man.
+
+## Status
+In development (expected stable, official branch release 2016.06.30)
 
 ## Brief
 Balto is the next official software release for Laelaps. It will provide 

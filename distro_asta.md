@@ -19,14 +19,13 @@ It provides basic robotic functionality under ROS.
 Laelaps Robot | Hardware | &le; 2.1 (odroid xu3); &ge; 2.2 (odroid xu4)
 Laelaps Robot | OS | Ubuntu 14.04 LTS (Trusty) 32-bit armhf</td>
 Laelaps Host | OS | Ubuntu 14.04 LTS (Trusty) 64-bit amd64</td>
-ROS.org | ros-groovy-PACKAGE | indigo
+ROS.org | ros-indigo-PACKAGE | indigo
 ROS Industrial | industrial_core | branch indigo-devel
 ROS Third Party | usb_cam | branch develop
-RoadNarrows ROS | peripherals | branch master
-RoadNarrows SDKs | rnr-laelaps-dev<br>rnr-peripherals-dev | &ge; 2.1.2<br>&ge; 1.3.0
+RoadNarrows ROS | peripherals<br>laelaps | branch master<br>branch asta
+RoadNarrows SDKs | rnr-laelaps-dev<br>rnr-peripherals-dev | &ge; 2.1.5<br>&ge; 1.3.2
 
 ## Clone
-<b>Note:</b> Use master branch until the asta branch is released.
 ```
 git clone https://github.com/roadnarrows-robotics/laelaps --branch asta
 ```

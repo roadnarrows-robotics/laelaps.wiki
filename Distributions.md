@@ -18,8 +18,8 @@ quite unstable. Using this branch is highly discouraged.
 ## List of Distributions
 **Distro Logo** | **Distro** | **Status** | **Release Date** | **EOL Date**
   -----------   |   ------   |   ------   |   ------------   |   --------
-![Balto][distro_balto] | **Balto** | Planned | June 2016 | June 2018 |
-![Asta][distro_asta] | [**Asta**](https://github.com/roadnarrows-robotics/laelaps/wiki/distro_asta) | In Development | April 2016 | December 2016 |
+![Balto][distro_balto] | [**Balto**](https://github/com/roadnarrows-robotics/laelaps/wiki/distro_balto) | In Development | June 2016 | June 2018 |
+![Asta][distro_asta] | [**Asta**](https://github.com/roadnarrows-robotics/laelaps/wiki/distro_asta) | Released | April 2016 | December 2016 |
 
 
 ## Mythology &amp; Dogs

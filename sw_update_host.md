@@ -31,9 +31,9 @@ The host distribution branch must match the target distribution.
 #### &#10143; 2.1 Same Distribution
 Update to latest sources.
 ``` bash
-cd /opt/rnr_ros/src/peripherals
+cd ~/catkin_rnr/indigo/src/peripherals
 git pull
-cd /opt/rnr_ros/src/laelaps
+cd ~/catkin_rnr/indigo/src/laelaps
 git pull
 ```
 
@@ -43,7 +43,7 @@ Use `git status` to see which branch a source package is cloned from.
 The best way to move to a new branch is to delete the old source packages,
 then clone from the GitHub repository. For the Asta distribution:
 ``` bash
-cd /opt/rnr_ros/src
+cd ~/catkin_rnr/indigo/src
 rm -fr laelaps
 git clone https://github.com/roadnarrows-robotics/laelaps --branch asta
 ``` 
@@ -53,7 +53,7 @@ See
 #### &#10143; 2.3 Build
 Build the Laelaps ROS packages:
 ``` bash
-cd /opt/rnr_ros
-rm -fr build/ devel/  # clean any state
+cd ~/catkin_rnr/indigo
+rm -fr build/ devel/  # optionally clean any state
 catkin_make
 ```

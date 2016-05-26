@@ -33,34 +33,32 @@ of installation instructions must be performed once.</b>
 * Installation requires host to have network connectivity and DNS services.
 
 ## &#9654; 1. Install Ubuntu
-**Instructions for installing Ubuntu 14.04 Trusy (Long Term Support LTS) 64-Bit can be found here:**
-  * [Ubuntu](http://www.ubuntu.com/download/desktop) - (be sure to install the 64-bit version!)
+The latest Ubuntu LTS release can be found here:
+  * [Ubuntu Latest](http://www.ubuntu.com/download/desktop) - (be sure to install the 64-bit version!)
+
+Old Ubuntu LTS releases can be found here:
+  * [Old Ubuntu Releases](http://old-releases.ubuntu.com/releases)
 
 ## &#9654; 2. Install ROS
-
 **Instructions for installing ROS on you new Ubuntu System can be found here:**
   * [ROS-Indigo](http://wiki.ros.org/indigo/Installation/Ubuntu)
 
-Be sure to install additional utilities for the new _catkin_ build system...
-``` bash 
-sudo apt-get install python-wstool
-```
-... _and_ the control-msgs package
+Some additional ROS packages:
+* ROS control-msgs package
 ``` bash 
 sudo apt-get install ros-indigo-control-msgs
 ```
 
-... don't forget to run rosdep...
+* Don't forget to run rosdep...
 ```bash
 sudo rosdep init
 rosdep update
 ```
 
-... and finally, source the ROS configuration files:
+* Finally, source the ROS configuration files:
 ``` bash 
 source /opt/ros/indigo/setup.bash
 ```
-
 **Recommended**: If you want the ROS setup.bash script to be sourced
 automatically whenever a new terrminal is opened, add the previous command to
 the end of your .bashrc.
@@ -69,8 +67,8 @@ echo "source /opt/ros/indigo/setup.bash" >> ~/.bashrc
 ```
 **Before moving on, please follow some of the [ROS Tutorials](http://www.ros.org/wiki/ROS/Tutorials).**
 
-### &#9654; 3. Install RoadNarrows System SDK Dependencies
-RoadNarrows maintains a debian package repository for their core software
+### &#9654; 3. Install RoadNarrows SDK Dependencies
+RoadNarrows maintains a debian package repository for our core software
 libraries. 
 
 Setup keys.
@@ -116,12 +114,12 @@ We recommend overlaying the Laelaps ROS packages on your existing ROS installati
 Create a directory for your catkin workspace (for example in your home
 directory)
 ``` bash
-mkdir -p ~/catkin_rnr/src
+mkdir -p ~/catkin_rnr/indigo/src
 ```
 
 Initialize the catkin workspace
 ``` bash
-cd ~/catkin_rnr/src
+cd ~/catkin_rnr/indigo/src
 catkin_init_workspace
 ```
 
@@ -130,6 +128,7 @@ These branches should match the branches on the target Laelaps robot.
 
 For the unstable master branch:
 ``` bash
+cd ~/catkin_rnr/indigo/src
 git clone https://github.com/roadnarrows-robotics/laelaps
 git clone https://github.com/roadnarrows-robotics/peripherals
 git clone https://github.com/ros-industrial/industrial_core --branch indigo-devel
@@ -138,27 +137,27 @@ git clone https://github.com/bosch-ros-pkg/usb_cam
 
 Build the Laelaps ROS packages:
 ``` bash
-cd ~/catkin_rnr
+cd ~/catkin_rnr/indigo
 catkin_make
 ```
 
 Source devel/setup.bash to add this workspace to your ROS search paths:
 ``` bash
-source ~/catkin_rnr/devel/setup.bash
+source ~/catkin_rnr/indigo/devel/setup.bash
 ```
 
 **Recommended:** If you want the setup.bash script to be sourced automatically
 whenever a new terrminal is opened, add the previous command to the end of your
 .bashrc.
 ``` bash
-echo "source ~/catkin_rnr/devel/setup.bash" >> ~/.bashrc
+echo "source ~/catkin_rnr/indigo/devel/setup.bash" >> ~/.bashrc
 ```
 
 Or copy-paste the following shell snippet to the bottom of your .bashrc:
 ``` bash
 # ROS environment
 ros_base=/opt/ros/indigo
-ros_ws=~/catkin_rnr
+ros_ws=~/catkin_rnr/indigo
 if [[ -f ${ros_ws}/devel/setup.bash ]]
 then
   source ${ros_ws}/devel/setup.bash

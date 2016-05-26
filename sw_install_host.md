@@ -13,8 +13,8 @@ on a development host machine.
 The Laelaps ROS packages have been tested and are supported under the following
 host architectures:
 
-Architecture | Processor | OS | Description
------------- | --------- | -- | -----------
+**Architecture** | **Processor** | **OS** | **Description**
+  ------------   |   ---------   |  ----  |   -----------
 amd64 | x86_64 | 64-bit Ubuntu 14.04 Trusty | Intel/AMD compatible 64-bit processors
 armhf | armv7 | 32-bit Ubuntu 14.04 Trusty | 32-bit Cortex A15/A7 compatible processors
 

@@ -10,10 +10,17 @@ with the robot through a Host Computer. This page provides detailed
 configuration and installation instructions for the Laelaps ROS interface
 on a development host machine.
 
-The Laelaps ROS packages are supported under 64-bit Ubuntu Linux. Effective
-use of the Laelaps software requires a working knowledge of Linux and the
-BASH command line. If you're new to Linux, git/github, or the BASH command line,
-visit these pages first to get your bearings: 
+The Laelaps ROS packages have been tested and are supported under the following
+host architectures:
+
+Architecture | Processor | OS | Description
+------------ | --------- | -- | -----------
+amd64 | x86_64 | 64-bit Ubuntu 14.04 Trusty | Intel/AMD compatible 64-bit processors
+armhf | armv7 | 32-bit Ubuntu 14.04 Trusty | 32-bit Cortex A15/A7 compatible processors
+
+Effective use of the Laelaps software requires a working knowledge of Linux
+and the BASH command line. If you're new to Linux, git/github, or the BASH
+command line, visit these pages first to get your bearings: 
 
 * [Setup Git](https://help.github.com/articles/set-up-git)
 * [linuxcommand.org](http://www.linuxcommand.org/)
@@ -22,7 +29,7 @@ visit these pages first to get your bearings:
 of installation instructions must be performed once.</b>
 
 ## Prerequisites
-* Computer with x86_64 (amd64) compatible processors.
+* Computer with x86_64 (amd64) or armv7 (armhf) compatible processors.
 * Installation requires host to have network connectivity and DNS services.
 
 ## &#9654; 1. Install Ubuntu

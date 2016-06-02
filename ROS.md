@@ -1,3 +1,3 @@
-# Laelaps Robot Operatation System
+# Laelaps Robot Operating System
 &#9112; [**laelaps_control**](https://github.com/roadnarrows-robotics/laelaps/wiki/ros/laelaps_control)<br>
 

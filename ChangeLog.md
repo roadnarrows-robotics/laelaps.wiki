@@ -1,5 +1,17 @@
 # Change Log
 
+## 2016.06.21
+### Issue: RNR SDK Libraries Namespace Collision
+##### Behavior 
+The base RoadNarrows Robotics SDK libraries had a naming convention that could
+result in collisions with other unrelated libraries with the same name. This
+could result in build errors.
+##### Solution
+Rename the base RNR SDK library components to place them into a more unique
+namespace. The base libraries are now prefaced with the `librnr_` string.
+Please follow the [Software Update](https://github.com/roadnarrows-robotics/laelaps/wiki/Installation) instructions to install the latest changes.
+
+##### State
 ## 2016.04.13
 ### Issue: Motor encoder values miscalculated
 ##### Behavior
